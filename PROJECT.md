@@ -1,10 +1,10 @@
 # PROJECT.md
 
 ## Goal
-A small, finished, playable Unity missile-defense game that can ship to itch.io.
+A small, finished, playable Unity missile-puzzle game that can ship to itch.io.
 
 ## Users/Players
-Casual PC players on itch.io who enjoy short arcade defense games, played with a mouse and keyboard.
+Casual PC players on itch.io who enjoy short arcade puzzle games, played with a mouse and keyboard.
 
 ## Core mechanic/Features
 Angry Birds or Worms style. The player launches missiles at puzzle-style levels with destructible terrain. Missiles can hit boost and debuff pickups, and the player must destroy the level's targets.
